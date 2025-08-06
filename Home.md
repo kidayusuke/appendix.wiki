@@ -3,7 +3,9 @@
 本文は[こちら](https://www.ssi.or.jp/wp/wp-content/uploads/journal/Vol14No1_2.pdf)からご覧ください。
 
 # 事後予測と観測データの比較について
-図-5
+以下を図-5として掲載する予定でしたが、紙幅の関係で省略しました。
+
+
 
 <table>
 	<tr>
